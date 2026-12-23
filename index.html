@@ -4,449 +4,212 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TitanChatX | Chat. Play. Dominate.</title>
-<meta name="description" content="TitanChatX is a messaging app with Titan AI, end-to-end encrypted secret chats, deleted-message Recall, built-in games and a Titan Coins shop.">
-<meta name="theme-color" content="#080812">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&display=swap" rel="stylesheet">
+<meta name="description" content="TitanChatX is a messenger with games built in. No ads, we never sell your data, and you can check the download yourself. Android and web.">
+<meta name="theme-color" content="#0b0617">
 <link rel="canonical" href="https://titanchatx.questtitan.in/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="TitanChatX">
 <meta property="og:title" content="TitanChatX | Chat. Play. Dominate.">
-<meta property="og:description" content="A messenger with Titan AI, end-to-end encrypted secret chats, Recall, built-in games and a Titan Coins shop. Android.">
+<meta property="og:description" content="A messenger with games built in. No ads, no selling your data, and a download you can verify.">
 <meta property="og:url" content="https://titanchatx.questtitan.in/">
 <meta property="og:image" content="https://titanchatx.questtitan.in/og-image.png">
-<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="TitanChatX | Chat. Play. Dominate.">
-<meta name="twitter:description" content="A messenger with Titan AI, secret chats, Recall, built-in games and a coin shop. Android.">
-<meta name="twitter:image" content="https://titanchatx.questtitan.in/og-image.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"TitanChatX","alternateName":"Titan Chat X","description":"TitanChatX is an Android messenger with Titan AI, end-to-end encrypted secret chats, Recall, built-in games and a Titan Coins shop.","operatingSystem":"ANDROID","applicationCategory":"CommunicationApplication","url":"https://titanchatx.questtitan.in/","downloadUrl":"https://github.com/Devasena-K09/TitanChatX-Releases/releases/latest/download/TitanChatX.apk","softwareVersion":"3.22.0"}</script>
-<link rel="stylesheet" href="style.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2311101A'/%3E%3Cpath d='M8 9h16v4h-6v11h-4V13H8z' fill='%238957FF'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"TitanChatX","description":"A messenger with games built in. Android and web.","operatingSystem":"ANDROID","applicationCategory":"CommunicationApplication","url":"https://titanchatx.questtitan.in/","downloadUrl":"https://github.com/Devasena-K09/TitanChatX-Releases/releases/latest/download/TitanChatX.apk"}</script>
+<style>
+:root{--bg:#0b0617;--panel:#15102a;--line:#2b2250;--text:#f4f0ff;--mute:#b9aedb;--violet:#a98bff;--pink:#ff5fb2;--teal:#2ee6d6}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 520px at 78% -8%,#3a1a86 0,transparent 62%),radial-gradient(700px 420px at 0% 30%,#241052 0,transparent 60%),var(--bg);color:var(--text);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--violet);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #fff;outline-offset:3px;border-radius:8px}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:10px 14px;border-radius:8px;z-index:9}
+.skip:focus{left:8px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:22px;padding-bottom:6px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--text);font-weight:800;letter-spacing:.22em;font-size:15px}
+.logo svg{width:40px;height:40px}
+.logo b{color:var(--violet);font-weight:800}
+nav.main{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+nav.main a{color:var(--mute);text-decoration:none;font-size:15px}
+nav.main a:hover{color:var(--text)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:14px;background:linear-gradient(135deg,#6a2bf0,#b63cf0);color:#fff;font-weight:700;text-decoration:none;border:0;font-size:16px;box-shadow:0 10px 30px -10px #8b3cf0}
+.btn:hover{filter:brightness(1.1)}
+.btn.ghost{background:transparent;border:1.5px solid var(--line);box-shadow:none;color:var(--text)}
+.btn.ghost:hover{border-color:var(--violet)}
+.btn.small{padding:9px 16px;font-size:14.5px;border-radius:11px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;padding:56px 0 40px}
+.eyebrow{display:inline-block;color:var(--teal);font-weight:700;letter-spacing:.18em;font-size:12.5px;margin:0 0 14px}
+h1{font-size:clamp(36px,5.6vw,60px);line-height:1.06;margin:0 0 18px;letter-spacing:-.02em}
+h1 span{background:linear-gradient(90deg,#b99cff,#ff5fb2);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:19px;color:var(--mute);margin:0 0 26px;max-width:30em}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.assure{display:flex;gap:10px 22px;flex-wrap:wrap;margin:24px 0 0;padding:0;list-style:none;color:var(--mute);font-size:14.5px}
+.assure li{display:flex;align-items:center;gap:8px}
+.assure svg{width:18px;height:18px;flex:none;color:var(--teal)}
+/* phone */
+.phone{width:min(300px,100%);margin:0 auto;background:#0e0a1f;border:1.5px solid var(--line);border-radius:36px;padding:14px;box-shadow:0 40px 80px -30px #6a2bf0aa}
+.ph-top{display:flex;align-items:center;gap:10px;padding:6px 6px 12px;border-bottom:1px solid var(--line)}
+.av{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#6a2bf0,#ff5fb2);display:grid;place-items:center;font-weight:800;font-size:14px}
+.ph-top small{display:block;color:var(--mute);font-size:12px;line-height:1.2}
+.msgs{display:flex;flex-direction:column;gap:9px;padding:14px 4px 6px}
+.m{max-width:80%;padding:9px 13px;border-radius:16px;font-size:14.5px;line-height:1.4}
+.m.in{background:#201a3a;border-top-left-radius:5px}
+.m.out{align-self:flex-end;background:linear-gradient(135deg,#6a2bf0,#a43cf0);border-top-right-radius:5px}
+.duel{align-self:stretch;display:flex;align-items:center;gap:10px;background:#1b1536;border:1px solid var(--line);border-radius:14px;padding:10px 12px;font-size:13.5px}
+.duel b{display:block;font-size:14px}
+.duel i{font-style:normal;color:var(--mute)}
+.duel .dot{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,#2ee6d6,#6a2bf0);flex:none}
+.cap{text-align:center;color:var(--mute);font-size:12.5px;margin:12px 0 0}
+/* sections */
+section{padding:48px 0}
+h2{font-size:clamp(26px,3.6vw,36px);line-height:1.15;margin:0 0 10px;letter-spacing:-.01em}
+.sub{color:var(--mute);margin:0 0 28px;max-width:38em}
+.grid{display:grid;gap:14px}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.card{background:linear-gradient(180deg,#171230,#120d26);border:1px solid var(--line);border-radius:18px;padding:20px}
+.card h3{margin:0 0 6px;font-size:17px}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.ico{width:40px;height:40px;border-radius:12px;background:#241a4d;display:grid;place-items:center;margin-bottom:12px;color:var(--violet)}
+.ico svg{width:22px;height:22px}
+.trust{background:linear-gradient(180deg,#171236,#0f0a22);border:1px solid #3b2d78;border-radius:26px;padding:34px 26px}
+.trust .more{margin:22px 0 0;display:flex;gap:12px 22px;flex-wrap:wrap;align-items:center}
+.honest{margin:22px 0 0;color:var(--mute);font-size:15px;border-left:3px solid var(--violet);padding:2px 0 2px 14px}
+code{background:#1d1640;border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.9em;word-break:break-all}
+.final{text-align:center;padding:44px 22px;border:1px solid var(--line);border-radius:26px;background:radial-gradient(500px 220px at 50% 0,#3a1a86aa,transparent 70%),var(--panel)}
+.final .cta{justify-content:center}
+details{max-width:560px;margin:22px auto 0;text-align:left;background:#120d26;border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+summary{cursor:pointer;font-weight:600}
+details p{color:var(--mute);margin:10px 0 0;font-size:15px}
+footer{padding:36px 0 60px;color:var(--mute);font-size:14.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:var(--mute);margin-right:16px}
+footer a:hover{color:var(--text)}
+@media(max-width:860px){.hero{grid-template-columns:1fr;padding-top:34px}.g4{grid-template-columns:1fr 1fr}.g3{grid-template-columns:1fr}.phone{order:2}}
+@media(max-width:520px){.g4{grid-template-columns:1fr}nav.main a.hide-s{display:none}.btn{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-<a class="skip" href="#home">Skip to content</a>
+<a class="skip" href="#main">Skip to content</a>
+
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
 <defs>
-<symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10.5" width="16" height="10" rx="3"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></symbol>
-<symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.4A8 8 0 1 1 21 12z"/></symbol>
-<symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></symbol>
-<symbol id="i-cards" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="11" height="15" rx="2.5"/><path d="M17 8.5l3.2 1.2a1.5 1.5 0 0 1 .9 1.9l-3.6 8.4"/></symbol>
-<symbol id="i-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
-<symbol id="i-game" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7" width="19" height="11" rx="5"/><path d="M8 10.5v4M6 12.5h4M15.5 11.5h.01M18 13.5h.01"/></symbol>
-<symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
-<symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4-4"/></symbol>
-<symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
-<symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
-<symbol id="i-send" viewBox="0 0 24 24" fill="#fff"><path d="M3 20.5l18-8.5L3 3.5v6.6l11 1.9-11 1.9z"/></symbol>
-<symbol id="i-play" viewBox="0 0 24 24" fill="#fff"><path d="M7 4.5v15l13-7.5z"/></symbol>
-<symbol id="i-video" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="12.5" height="12" rx="3"/><path d="M15.5 10.5l5-3v9l-5-3"/></symbol>
-<symbol id="i-tasks" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5l1.8 1.8L9 5M4 13l1.8 1.8L9 11.5M4 19.5l1.8 1.8L9 18M12.5 7h8M12.5 13.5h8M12.5 20h8"/></symbol>
-<symbol id="i-undo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></symbol>
-<symbol id="i-eyeoff" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18M10.6 6.2A9.8 9.8 0 0 1 12 6c5 0 8.5 4.5 9.5 6-.5.8-1.5 2.1-2.9 3.3M6.4 7.8C4.6 9.2 3.4 10.9 2.5 12c1 1.5 4.5 6 9.5 6 1.4 0 2.7-.4 3.8-.9M9.9 10a3 3 0 0 0 4.1 4.1"/></symbol>
-<symbol id="i-trash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></symbol>
-<symbol id="i-gem" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20M9 3l-2 6 5 12 5-12-2-6"/></symbol>
-<symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M8 7h7"/></symbol>
-<symbol id="i-dot" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
-<symbol id="i-ring" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M6.3 6.3a8 8 0 0 0 0 11.4M17.7 6.3a8 8 0 0 1 0 11.4"/></symbol>
-<symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c.8-3.6 3.6-5.4 7-5.4s6.2 1.8 7 5.4"/></symbol>
-<symbol id="i-logo" viewBox="0 0 32 32"><path d="M16 2l12.5 7.2v14.6L16 31 3.5 23.8V9.2z" fill="#11101A" stroke="#8957FF" stroke-width="1.6"/><path d="M9.5 11h13v3.4h-5V23h-3.4v-8.6h-4.6z" fill="#F5F3FA"/></symbol>
+<linearGradient id="lg-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1E0B55"/><stop offset=".55" stop-color="#5A22D6"/><stop offset="1" stop-color="#B63CF0"/></linearGradient>
+<linearGradient id="lg-bub" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#DCCBFF"/></linearGradient>
+<linearGradient id="lg-bolt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6A2BF0"/><stop offset="1" stop-color="#C13BE8"/></linearGradient>
+<symbol id="i-logo" viewBox="0 0 1024 1024"><rect width="1024" height="1024" rx="224" fill="url(#lg-bg)"/><path d="M300 250H724Q792 250 792 318V592Q792 660 724 660H478L338 772L362 660H300Q232 660 232 592V318Q232 250 300 250Z" fill="url(#lg-bub)"/><path d="M566 296L398 512H494L450 652L632 420H524Z" fill="url(#lg-bolt)"/><circle cx="736" cy="306" r="30" fill="#2EE6D6"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 11V8a4 4 0 018 0v3" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+<symbol id="i-game" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="10" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 11v4M6 13h4M16 12h.01M18 14h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M6 4h4l2 5-3 2a11 11 0 005 5l2-3 5 2v4a2 2 0 01-2 2A16 16 0 014 6a2 2 0 012-2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+<symbol id="i-brush" viewBox="0 0 24 24"><path d="M4 20c4 0 5-2 5-4l-2-2c-2 0-4 1-4 4zM9 14l9-9 2 2-9 9z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+<symbol id="i-trash" viewBox="0 0 24 24"><path d="M5 7h14M9 7V4h6v3M7 7l1 13h8l1-13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-hash" viewBox="0 0 24 24"><path d="M9 4L7 20M17 4l-2 16M4 9h16M3 15h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
 </defs>
 </svg>
 
-<div id="bar" aria-hidden="true"></div>
-<div class="ambient" aria-hidden="true"></div>
-<canvas id="fx" aria-hidden="true"></canvas>
-
-<header class="top" id="top">
+<header>
   <div class="wrap">
-    <nav class="bar" aria-label="Main">
-      <a class="logo" href="#home" aria-label="TitanChatX home"><svg><use href="#i-logo"/></svg><span>TITAN<b>CHATX</b></span></a>
-      <div class="links" id="links">
-        <a href="#experience">Product</a>
-        <a href="#features">Features</a>
-        <a href="#how">How it works</a>
-        <a href="#privacy">Privacy</a>
-        <a href="#whatsnew">What's new</a>
-        <a href="#plans">Plans</a>
-        <a href="#faq">FAQ</a>
-        <a class="btn small" href="#get" data-install>Get TitanChatX</a>
-      </div>
-      <button class="menu" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="links"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <a class="logo" href="#top" aria-label="TitanChatX home"><svg aria-hidden="true"><use href="#i-logo"/></svg><span>TITAN<b>CHATX</b></span></a>
+    <nav class="main" aria-label="Main">
+      <a class="hide-s" href="#features">Features</a>
+      <a href="safe.html">Is it safe?</a>
+      <a class="btn small" href="#get">Get the app</a>
     </nav>
   </div>
 </header>
 
-<main id="home">
-<!-- HERO -->
-<div class="wrap">
+<main id="main">
+<div class="wrap" id="top">
   <div class="hero">
     <div>
-      <span class="eyebrow rv"><i></i>CHAT. PLAY. DOMINATE.</span>
-      <h1 class="type rv" style="--i:1" aria-label="Chat Without Limits. Think Beyond Messages. Your Conversations. Reimagined.">
-        <span class="sizer" aria-hidden="true"><span>Chat Without Limits.</span><span>Think Beyond Messages.</span><span>Your Conversations. Reimagined.</span></span>
-        <span class="live" aria-hidden="true"><span id="typed">Chat Without Limits.</span><span class="caret" id="caret"></span></span>
-      </h1>
-      <p class="lead rv" style="--i:2">TitanChatX is a messenger with more in it: Titan AI that helps with your chats, secret chats that are end-to-end encrypted, games you can play with friends inside the conversation, and a coin shop to make it all yours.</p>
-      <div class="cta rv" style="--i:3"><a class="btn" href="#get" data-install>Get TitanChatX</a><a class="btn ghost" href="#experience">Explore features</a></div>
-      <p class="note rv" style="--i:4">Android first. Screens on this page are illustrative.</p>
+      <p class="eyebrow">CHAT. PLAY. DOMINATE.</p>
+      <h1>A messenger with <span>games built in.</span></h1>
+      <p class="lead">Chat with friends, call them, and challenge them to a quick game without leaving the conversation.</p>
+      <div class="cta">
+        <a class="btn" href="https://github.com/Devasena-K09/TitanChatX-Releases/releases/latest/download/TitanChatX.apk">Download for Android</a>
+        <a class="btn ghost" href="https://app.titanchatx.questtitan.in">Try it in your browser</a>
+      </div>
+      <ul class="assure" aria-label="Our promises">
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>No ads</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>We never sell your data</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>No contacts or location access</li>
+      </ul>
     </div>
-
-    <div class="stage rv" style="--i:2" id="stage">
-      <div class="halo" data-parallax="0.04"></div>
-      <div class="phone" data-parallax="-0.02">
-        <div class="screen">
-          <div class="status"><span>9:41</span><span class="sb"><svg width="15" height="10" viewBox="0 0 15 10" fill="currentColor"><rect x="0" y="6" width="2.5" height="4" rx=".6"/><rect x="4" y="4" width="2.5" height="6" rx=".6"/><rect x="8" y="2" width="2.5" height="8" rx=".6"/><rect x="12" y="0" width="2.5" height="10" rx=".6"/></svg><svg width="22" height="10" viewBox="0 0 22 10"><rect x=".5" y=".5" width="18" height="9" rx="2.5" fill="none" stroke="currentColor" opacity=".6"/><rect x="2" y="2" width="13" height="6" rx="1.4" fill="currentColor"/><rect x="19.5" y="3.2" width="1.6" height="3.6" rx=".8" fill="currentColor" opacity=".6"/></svg></span></div>
-          <div class="app-head">
-            <div class="av">A</div>
-            <div><div class="nm">Aarav</div><div class="st" id="hStatus">online</div></div>
-            <div class="ic"><svg><use href="#i-phone"/></svg><svg><use href="#i-video"/></svg></div>
-          </div>
-          <div class="msgs" id="heroChat">
-            <div class="day">TODAY</div>
-            <div class="b th in">Level 12 done. Four stars.<small>9:36</small></div>
-            <div class="b me in"><div class="quote"><b>Aarav</b>Level 12 done. Four stars.</div>No way. Send me a duel.<small>9:37 <span class="tk read">&#10003;&#10003;</span></small></div>
-            <div class="b th in" style="padding:5px"><div class="ph"></div><small>9:37</small></div>
-            <div class="b th dyn"><div class="invite"><div class="gem">T</div><div><b>Titan Crush duel</b><span>Your turn. Same board.</span></div></div><small>9:38</small></div>
-            <div class="b me dyn" id="sentMsg">Send it. I am taking you down.<small>9:39 <span class="tk" id="tick">&#10003;</span></small></div>
-            <div class="b th dyn" id="voiceB"><div class="voice"><div class="play"><svg><use href="#i-play"/></svg></div><div class="wave" data-wave="22" aria-hidden="true"></div><span class="vt" data-dur="12">0:00</span></div><small>9:39</small></div>
-            <div class="typing" id="typing"><i></i><i></i><i></i></div>
-          </div>
-          <div class="composer"><div class="in" id="comp">Message</div><div class="send" id="sendBtn"><svg><use href="#i-send"/></svg></div></div>
+    <div>
+      <div class="phone" role="img" aria-label="Illustration of a TitanChatX conversation with a game challenge">
+        <div class="ph-top"><div class="av">A</div><div><b>Aarav</b><small>online</small></div></div>
+        <div class="msgs">
+          <div class="m in">Level 12 done. Four stars.</div>
+          <div class="m out">No way. Send me a duel</div>
+          <div class="duel"><div class="dot"></div><div><b>Titan Crush duel</b><i>Your turn. Same board.</i></div></div>
+          <div class="m in">Send it. I am taking you down.</div>
         </div>
       </div>
-      <div class="float f1 near" data-parallax="0.07"><div class="tag"><svg width="12" height="12"><use href="#i-spark"/></svg>TITAN AI</div><b>Summary</b><span>Plans set for Saturday. Two tasks found.</span></div>
-      <div class="float f2" data-parallax="-0.05" style="--d:-2s"><div class="tag"><svg width="12" height="12"><use href="#i-lock"/></svg>SECRET CHAT</div><span>End-to-end encrypted</span></div>
-      <div class="float f3 far" data-parallax="0.03" style="--d:-3.5s"><div class="tag"><svg width="12" height="12"><use href="#i-mic"/></svg>VOICE</div><span>Transcript ready</span><div class="mw"><div class="wave" data-wave="14" data-static aria-hidden="true"></div><span style="font-size:10px">0:12</span></div></div>
-      <div class="float f4 near" data-parallax="-0.06" style="--d:-1s"><span class="coin"><i></i>+50 coins</span><br><span>You won the duel</span></div>
+      <p class="cap">Illustration. Screens may differ.</p>
     </div>
   </div>
 </div>
 
-<!-- EXPERIENCE (right after the hero) -->
-<section id="experience"><div class="wrap">
-  <p class="kicker rv">THE EXPERIENCE</p>
-  <h2 class="sec rv" style="--i:1">Chat. Play. Earn. One app.</h2>
-  <p class="sec-sub rv" style="--i:2">A closer look at three screens of TitanChatX: your chats, the Arcade, and the coin shop. These are illustrative.</p>
-
-  <div class="trio" id="trio">
-    <figure class="tp side l"><div class="phone"><div class="screen">
-      <div class="status"><span>9:41</span><span class="sb"><svg width="15" height="10" viewBox="0 0 15 10" fill="currentColor"><rect x="0" y="6" width="2.5" height="4" rx=".6"/><rect x="4" y="4" width="2.5" height="6" rx=".6"/><rect x="8" y="2" width="2.5" height="8" rx=".6"/><rect x="12" y="0" width="2.5" height="10" rx=".6"/></svg><svg width="22" height="10" viewBox="0 0 22 10"><rect x=".5" y=".5" width="18" height="9" rx="2.5" fill="none" stroke="currentColor" opacity=".6"/><rect x="2" y="2" width="13" height="6" rx="1.4" fill="currentColor"/><rect x="19.5" y="3.2" width="1.6" height="3.6" rx=".8" fill="currentColor" opacity=".6"/></svg></span></div>
-      <div class="listhead"><span>Chats</span><svg><use href="#i-search"/></svg></div>
-      <div class="chips"><span class="chip hot">All</span><span class="chip">Unread</span><span class="chip">Needs reply</span></div>
-      <div class="rows">
-        <div class="row"><div class="av">A<i class="on-dot"></i></div><div><div class="n">Aarav</div><div class="m">Titan Crush duel: your turn</div></div><div class="t">9:41<br><span class="bd">2</span></div></div>
-        <div class="row"><div class="av s">M</div><div><div class="n">Meera</div><div class="m">Booked the flight tickets</div></div><div class="t">9:12<br><span style="color:var(--violet);letter-spacing:-.18em">&#10003;&#10003;</span></div></div>
-        <div class="row"><div class="av s">R</div><div><div class="n">Riya</div><div class="m"><svg><use href="#i-lock"/></svg>Secret chat</div></div><div class="t">9:02</div></div>
-        <div class="row"><div class="av">C</div><div><div class="n">College Squad</div><div class="m">Kabir: who is in for Saturday?</div></div><div class="t">8:47<br><span class="bd">5</span></div></div>
-        <div class="row"><div class="av s">T</div><div><div class="n">TitanChatX</div><div class="m">Welcome to TitanChatX</div></div><div class="t">Yesterday</div></div>
-        <div class="row"><div class="av s">S</div><div><div class="n">Saved messages</div><div class="m">Trip plan.pdf</div></div><div class="t">Mon</div></div>
-      </div>
-      <div class="nav5"><div class="on"><svg><use href="#i-chat"/></svg>Chats</div><div><svg><use href="#i-ring"/></svg>Updates</div><div><svg><use href="#i-phone"/></svg>Calls</div><div><svg><use href="#i-game"/></svg>Game</div><div><svg><use href="#i-user"/></svg>You</div></div>
-    </div></div><figcaption><h3>Chats that stay organized</h3><p>Filter by unread or Needs reply, spot secret chats at a glance, and see who is online.</p></figcaption></figure>
-
-    <figure class="tp mid"><div class="phone"><div class="screen">
-      <div class="status"><span>9:41</span><span class="sb"><svg width="15" height="10" viewBox="0 0 15 10" fill="currentColor"><rect x="0" y="6" width="2.5" height="4" rx=".6"/><rect x="4" y="4" width="2.5" height="6" rx=".6"/><rect x="8" y="2" width="2.5" height="8" rx=".6"/><rect x="12" y="0" width="2.5" height="10" rx=".6"/></svg><svg width="22" height="10" viewBox="0 0 22 10"><rect x=".5" y=".5" width="18" height="9" rx="2.5" fill="none" stroke="currentColor" opacity=".6"/><rect x="2" y="2" width="13" height="6" rx="1.4" fill="currentColor"/><rect x="19.5" y="3.2" width="1.6" height="3.6" rx=".8" fill="currentColor" opacity=".6"/></svg></span></div>
-      <div class="listhead"><span>Arcade</span><span class="coinchip"><i></i>1,240</span></div>
-      <div class="pad" style="gap:9px;padding-top:6px">
-        <div class="gcard a"><div class="gi"><svg><use href="#i-gem"/></svg></div><div><b>TITAN CRUSH</b><span>Match gems. Beat your level.</span></div></div>
-        <div class="gcard b2"><div class="gi"><svg><use href="#i-cards"/></svg></div><div><b>TITAN MEMORY</b><span>Flip cards, find all pairs.</span></div></div>
-        <div class="gcard c"><div class="gi"><svg><use href="#i-book"/></svg></div><div><b>STORY QUEST</b><span>Your choices decide the ending.</span></div></div>
-        <div class="gcard" style="border-color:var(--violet);background:var(--violet-soft)"><div class="gi"><svg><use href="#i-game"/></svg></div><div><b>CHALLENGE A FRIEND</b><span>Same board. Highest score wins.</span></div></div>
-        <div class="lv"><div>1</div><div>2</div><div>3</div><div>4</div><div class="lk"><svg><use href="#i-lock"/></svg></div></div>
-      </div>
-      <div class="nav5"><div><svg><use href="#i-chat"/></svg>Chats</div><div><svg><use href="#i-ring"/></svg>Updates</div><div><svg><use href="#i-phone"/></svg>Calls</div><div class="on"><svg><use href="#i-game"/></svg>Game</div><div><svg><use href="#i-user"/></svg>You</div></div>
-    </div></div><figcaption><h3>An arcade inside your messenger</h3><p>Three games, friend duels and daily coins, one tap from any chat.</p></figcaption></figure>
-
-    <figure class="tp side r"><div class="phone"><div class="screen">
-      <div class="status"><span>9:41</span><span class="sb"><svg width="15" height="10" viewBox="0 0 15 10" fill="currentColor"><rect x="0" y="6" width="2.5" height="4" rx=".6"/><rect x="4" y="4" width="2.5" height="6" rx=".6"/><rect x="8" y="2" width="2.5" height="8" rx=".6"/><rect x="12" y="0" width="2.5" height="10" rx=".6"/></svg><svg width="22" height="10" viewBox="0 0 22 10"><rect x=".5" y=".5" width="18" height="9" rx="2.5" fill="none" stroke="currentColor" opacity=".6"/><rect x="2" y="2" width="13" height="6" rx="1.4" fill="currentColor"/><rect x="19.5" y="3.2" width="1.6" height="3.6" rx=".8" fill="currentColor" opacity=".6"/></svg></span></div>
-      <div class="listhead"><span>Coin shop</span><span class="coinchip"><i></i>1,240</span></div>
-      <div class="pad" style="gap:10px;padding-top:6px">
-        <div class="seg"><span class="on">Chat themes</span><span>Bubble styles</span></div>
-        <div class="shopg">
-          <div class="sc"><div class="pv" style="background:linear-gradient(160deg,#0C0306,#2A0710);--ma:#B0163C"><i></i><i class="m"></i></div><div class="inf"><b>Crimson Night</b><span class="pr"><i></i>500</span></div></div>
-          <div class="sc"><div class="pv" style="background:linear-gradient(160deg,#140812,#2B1030);--ma:#D14C93"><i></i><i class="m"></i></div><div class="inf"><b>Sakura</b><span class="own">Owned</span></div></div>
-          <div class="sc"><div class="pv" style="background:linear-gradient(160deg,#050505,#14110A);--ma:#C9A24B"><i></i><i class="m"></i></div><div class="inf"><b>Obsidian Gold</b><span class="pr"><i></i>900</span></div></div>
-          <div class="sc"><div class="pv" style="background:linear-gradient(160deg,#05020F,#3A0F4A);--ma:#6A3DF0"><i></i><i class="m"></i></div><div class="inf"><b>Nebula</b><span class="pr"><i></i>1500</span></div></div>
-        </div>
-        <div class="chip hot" style="align-self:center">Preview in a chat first</div>
-      </div>
-    </div></div><figcaption><h3>Make it yours</h3><p>Earn coins by playing, then unlock premium chat themes and bubble styles.</p></figcaption></figure>
-  </div>
-</div></section>
-
-<div class="strip" aria-hidden="true"><div class="track" id="track">
-  <span>SECRET CHATS</span><span>TITAN AI</span><span>RECALL</span><span>SMART SEARCH</span><span>TITAN CRUSH</span><span>TITAN MEMORY</span><span>STORY QUEST</span><span>VOICE CALLS</span><span>STORIES</span><span>COIN SHOP</span>
-  <span>SECRET CHATS</span><span>TITAN AI</span><span>RECALL</span><span>SMART SEARCH</span><span>TITAN CRUSH</span><span>TITAN MEMORY</span><span>STORY QUEST</span><span>VOICE CALLS</span><span>STORIES</span><span>COIN SHOP</span>
-</div></div>
-
-<!-- SHOWCASE -->
-<section id="showcase"><div class="wrap">
-  <p class="kicker rv">TAKE THE TOUR</p>
-  <h2 class="sec rv" style="--i:1">See how it feels inside.</h2>
-  <p class="sec-sub rv" style="--i:2">Pick a tab. These are illustrative screens of what TitanChatX does, and a few are playable right here.</p>
-
-  <div class="show">
-    <div class="tabs rv" role="tablist" aria-label="Product tour" id="tabs">
-      <button class="tab" role="tab" aria-selected="true" data-s="0"><span class="ti"><svg><use href="#i-chat"/></svg></span><span><h3>Messaging</h3><p>Clean, fast chats with replies, photos, voice notes, stickers and read ticks.</p></span><span class="prog"><i></i></span></button>
-      <button class="tab" role="tab" aria-selected="false" data-s="1"><span class="ti"><svg><use href="#i-spark"/></svg></span><span><h3>Titan AI</h3><p>Summarize a chat, ask about it, pull out tasks or draft a reply. Only when you tap it.</p></span><span class="prog"><i></i></span></button>
-      <button class="tab" role="tab" aria-selected="false" data-s="2"><span class="ti"><svg><use href="#i-cards"/></svg></span><span><h3>Titan Memory</h3><p>A card-matching game you can play alone or as a duel against a friend. Try it here.</p></span><span class="prog"><i></i></span></button>
-      <button class="tab" role="tab" aria-selected="false" data-s="3"><span class="ti"><svg><use href="#i-mic"/></svg></span><span><h3>Voice messages</h3><p>Send a voice note, then get a text transcript when you cannot listen.</p></span><span class="prog"><i></i></span></button>
-      <button class="tab" role="tab" aria-selected="false" data-s="4"><span class="ti"><svg><use href="#i-game"/></svg></span><span><h3>Play in chat</h3><p>Challenge a friend to Titan Crush, Memory or Story Quest. Win coins.</p></span><span class="prog"><i></i></span></button>
-      <button class="tab" role="tab" aria-selected="false" data-s="5"><span class="ti"><svg><use href="#i-shield"/></svg></span><span><h3>Privacy</h3><p>Secret chats with end-to-end encryption and a safety number to verify.</p></span><span class="prog"><i></i></span></button>
+<section id="trust" aria-labelledby="t-h"><div class="wrap">
+  <div class="trust">
+    <h2 id="t-h">New app? Here is how you can check it yourself.</h2>
+    <p class="sub">We would rather you verify than just believe us.</p>
+    <div class="grid g4">
+      <div class="card"><div class="ico"><svg aria-hidden="true"><use href="#i-hash"/></svg></div><h3>A download you can verify</h3><p>Every release on GitHub shows a checksum, so you can confirm the file is exactly what we built.</p></div>
+      <div class="card"><div class="ico"><svg aria-hidden="true"><use href="#i-eye"/></svg></div><h3>Permissions, explained</h3><p>Camera and microphone are used only during calls and voice notes. No contacts, location or SMS.</p></div>
+      <div class="card"><div class="ico"><svg aria-hidden="true"><use href="#i-check"/></svg></div><h3>No payments today</h3><p>The app does not ask for card or bank details. Coins are earned by playing, not bought.</p></div>
+      <div class="card"><div class="ico"><svg aria-hidden="true"><use href="#i-trash"/></svg></div><h3>Leave any time</h3><p>Delete your account and data yourself from Settings. No email needed.</p></div>
     </div>
-
-    <div class="phone-wrap rv" style="--i:1">
-      <div class="phone"><div class="screen">
-        <div class="status"><span>9:41</span><span class="sb"><svg width="15" height="10" viewBox="0 0 15 10" fill="currentColor"><rect x="0" y="6" width="2.5" height="4" rx=".6"/><rect x="4" y="4" width="2.5" height="6" rx=".6"/><rect x="8" y="2" width="2.5" height="8" rx=".6"/><rect x="12" y="0" width="2.5" height="10" rx=".6"/></svg><svg width="22" height="10" viewBox="0 0 22 10"><rect x=".5" y=".5" width="18" height="9" rx="2.5" fill="none" stroke="currentColor" opacity=".6"/><rect x="2" y="2" width="13" height="6" rx="1.4" fill="currentColor"/><rect x="19.5" y="3.2" width="1.6" height="3.6" rx=".8" fill="currentColor" opacity=".6"/></svg></span></div>
-        <div class="slides" id="slides">
-
-          <!-- 0 messaging -->
-          <div class="slide on" data-s="0">
-            <div class="app-head"><div class="av s">M</div><div><div class="nm">Meera</div><div class="st">last seen 5 min ago</div></div><div class="ic"><svg><use href="#i-phone"/></svg><svg><use href="#i-video"/></svg></div></div>
-            <div class="msgs">
-              <div class="b th in">Lunch at 1?<small>12:02</small></div>
-              <div class="b me in">Yes. Same place?<small>12:03</small></div>
-              <div class="b th in" style="padding:5px"><div style="width:190px;height:96px;border-radius:12px;background:linear-gradient(135deg,#2a1f55,#8957ff 60%,#c6c8d2)"></div><small>12:04</small></div>
-              <div class="b me in">Perfect. Booking now.<small>12:04 &nbsp;&#10003;&#10003;</small></div>
-            </div>
-            <div class="composer"><div class="in">Message</div><div class="send"><svg><use href="#i-send"/></svg></div></div>
-          </div>
-
-          <!-- 1 AI -->
-          <div class="slide" data-s="1">
-            <div class="title-row"><svg width="18" height="18" style="color:var(--violet)"><use href="#i-spark"/></svg>Titan AI</div>
-            <div class="pad">
-              <div style="display:flex;gap:6px;flex-wrap:wrap"><span class="chip hot">Summarize</span><span class="chip">Ask</span><span class="chip">Tasks</span><span class="chip">Draft reply</span></div>
-              <div class="card"><h4>SUMMARY</h4><p id="aiType" data-text="Meera and you are meeting Saturday at 1. She will book the table and you will bring the tickets.">&nbsp;</p></div>
-              <div class="card"><h4>TASKS FOUND</h4>
-                <div class="task"><button class="cb" aria-label="toggle"><svg><use href="#i-check"/></svg></button><span>Bring the tickets</span></div>
-                <div class="task"><button class="cb done" aria-label="toggle"><svg><use href="#i-check"/></svg></button><span>Book the table</span></div>
-              </div>
-              <div class="chip hot" style="align-self:flex-start">Add to chat Space</div>
-            </div>
-          </div>
-
-          <!-- 2 memory -->
-          <div class="slide" data-s="2">
-            <div class="title-row"><svg width="18" height="18" style="color:var(--violet)"><use href="#i-cards"/></svg>Titan Memory</div>
-            <div class="pad">
-              <div class="mrow"><span>Find all pairs</span><span id="mMoves">Moves: 0</span></div>
-              <div class="mem" id="mem"></div>
-              <div class="mrow"><span id="mMsg">Tap a card</span><button id="mReset" type="button">Shuffle</button></div>
-            </div>
-          </div>
-
-          <!-- 3 voice -->
-          <div class="slide" data-s="3">
-            <div class="app-head"><div class="av">A</div><div><div class="nm">Aarav</div><div class="st">online</div></div></div>
-            <div class="pad" style="justify-content:flex-end">
-              <div class="big-voice" style="align-self:flex-start;width:90%"><div class="play"><svg><use href="#i-play"/></svg></div><div class="wave" data-wave="28" aria-hidden="true"></div><span class="vt" data-dur="18" style="font-size:11px">0:00</span></div>
-              <div class="card"><h4>TRANSCRIPT</h4><p id="trType" data-text="Hey, I will be ten minutes late. Start without me and save me a seat near the window.">&nbsp;</p></div>
-              <div class="chip" style="align-self:flex-start">Transcribed on request</div>
-            </div>
-            <div class="composer"><div class="in">Hold to record</div><div class="send"><svg><use href="#i-mic"/></svg></div></div>
-          </div>
-
-          <!-- 4 play -->
-          <div class="slide" data-s="4">
-            <div class="title-row"><svg width="18" height="18" style="color:var(--violet)"><use href="#i-game"/></svg>Friend duel</div>
-            <div class="pad">
-              <div class="card" style="text-align:center">
-                <h4>TITAN CRUSH DUEL</h4>
-                <div class="score"><div><div class="n" style="color:var(--violet)">340</div><small>You</small></div><div class="vs">VS</div><div><div class="n">295</div><small>Aarav</small></div></div>
-                <p style="margin-top:8px;font:700 15px var(--display)">You won!</p>
-                <p style="margin-top:6px"><span class="coin"><i></i>+60 coins</span></p>
-              </div>
-              <div class="games"><div><svg><use href="#i-gem"/></svg>Titan Crush</div><div><svg><use href="#i-cards"/></svg>Titan Memory</div><div><svg><use href="#i-book"/></svg>Story Quest</div></div>
-              <div class="chip hot" style="align-self:center">Challenge a friend</div>
-            </div>
-          </div>
-
-          <!-- 5 privacy -->
-          <div class="slide" data-s="5">
-            <div class="app-head"><div class="av s">R</div><div><div class="nm">Riya</div><div class="st" style="color:var(--silver)">secret chat</div></div></div>
-            <div class="pad">
-              <div class="lockbar"><svg><use href="#i-lock"/></svg>Messages in this chat are end-to-end encrypted.</div>
-              <div class="b th in" style="opacity:1;transform:none">This stays between us.<small>9:50</small></div>
-              <div class="b me in" style="opacity:1;transform:none">Always.<small>9:50</small></div>
-              <div class="card"><h4>SAFETY NUMBER (EXAMPLE)</h4>
-                <div class="safety"><span>48210</span><span>73905</span><span>11846</span><span>20573</span><span>96034</span><span>71288</span><span>35517</span><span>60942</span></div>
-                <p style="margin-top:8px;font-size:11.5px;color:var(--mute)">Compare it with your friend to confirm nobody is in the middle.</p></div>
-            </div>
-          </div>
-        </div>
-      </div></div>
+    <div class="more">
+      <a class="btn" href="safe.html">Read: Is TitanChatX safe?</a>
+      <a href="https://github.com/Devasena-K09/TitanChatX-Releases/releases/latest">See the latest release and checksum</a>
     </div>
+    <p class="honest">Honest detail: only Secret chats are end-to-end encrypted. Normal chats are stored on our servers so search and Titan AI can work.</p>
   </div>
 </div></section>
 
-<!-- FEATURES -->
-<section id="features"><div class="wrap">
-  <p class="kicker rv">FEATURES</p>
-  <h2 class="sec rv" style="--i:1">A messenger that does more.</h2>
-  <p class="sec-sub rv" style="--i:2">Everything below is in the app today. Try the little demos.</p>
-
-  <div class="bento">
-    <article class="tile s7 rv"><h3>Secret chats</h3><p>Turn on a secret chat and its messages and photos are encrypted on your phone. Only you and your friend can read them, and you can compare a safety number to verify.</p>
-      <div class="vis lockvis"><div class="ring"><svg><use href="#i-lock"/></svg></div><div class="mini" style="flex:1"><div style="color:var(--mute);font-size:11px;letter-spacing:.12em">SAFETY NUMBER</div><div id="safetyLive" style="font:600 15px ui-monospace,Menlo,monospace;color:var(--silver);margin-top:4px">48210 73905 11846</div></div></div></article>
-
-    <article class="tile s5 rv" style="--i:1"><h3>Titan AI</h3><p>Summaries, questions about a chat, task spotting and reply drafts. It runs only when you ask.</p>
-      <div class="vis" style="display:flex;gap:6px;flex-wrap:wrap"><span class="chip hot">Summarize</span><span class="chip">Ask</span><span class="chip">Find tasks</span><span class="chip">Draft reply</span><span class="chip">Translate</span></div></article>
-
-    <article class="tile s4 rv"><h3>Recall</h3><p>Deleted for everyone by mistake? You can restore your own messages for 30 days.</p>
-      <div class="vis"><div class="del" id="del"><span id="delTxt">This message was deleted</span><button id="delBtn" type="button">Restore</button></div></div></article>
-
-    <article class="tile s4 rv" style="--i:1"><h3>Smart Search</h3><p>Search across your chats and find the exact message, not just the person.</p>
-      <div class="vis"><div class="srch"><svg><use href="#i-search"/></svg><span id="srchType" data-text="flight tickets">&nbsp;</span></div><div class="hit">Meera: Booked the <mark>flight</mark> <mark>tickets</mark> for Friday</div></div></article>
-
-    <article class="tile s4 rv" style="--i:2"><h3>My Day and Spaces</h3><p>A daily list of chats that need a reply, plus shared tasks inside a chat.</p>
-      <div class="vis mini" id="todo">
-        <div class="task"><button class="cb" aria-label="toggle"><svg><use href="#i-check"/></svg></button><span>Reply to Aarav</span></div>
-        <div class="task"><button class="cb done" aria-label="toggle"><svg><use href="#i-check"/></svg></button><span>Send trip plan</span></div>
-        <div class="task"><button class="cb" aria-label="toggle"><svg><use href="#i-check"/></svg></button><span>Pay for tickets</span></div>
-      </div></article>
-
-    <article class="tile s4 rv"><h3>Voice and video calls</h3><p>Calls that try a direct link first and use a relay when networks get in the way.</p>
-      <div class="vis rings"><i></i><i></i><i></i><div class="core"><svg><use href="#i-phone"/></svg></div></div></article>
-
-    <article class="tile s4 rv" style="--i:1"><h3>Stories</h3><p>Share a moment your friends can view. Tap a ring to mark it as viewed.</p>
-      <div class="vis stories" id="stories"><div class="sring"><span>M</span></div><div class="sring"><span>A</span></div><div class="sring seen"><span>R</span></div><div class="sring"><span>K</span></div></div></article>
-
-    <article class="tile s4 rv" style="--i:2"><h3>Coin shop</h3><p>Earn Titan Coins from daily bonuses and games, then unlock premium chat themes and bubble styles.</p>
-      <div class="vis"><div class="sw" id="sw">
-        <button style="background:#8957FF;--c:#8957FF" aria-pressed="true" aria-label="Nebula"></button>
-        <button style="background:#E0446B;--c:#E0446B" aria-pressed="false" aria-label="Crimson"></button>
-        <button style="background:#E0A21B;--c:#E0A21B" aria-pressed="false" aria-label="Gold"></button>
-        <button style="background:#9AA0B4;--c:#9AA0B4" aria-pressed="false" aria-label="Silver"></button></div>
-        <div class="prev" id="prev"><div class="b th">Nice theme</div><div class="b me" style="align-self:flex-end">Thanks, just unlocked it</div></div></div></article>
-
-    <article class="tile s4 rv"><h3>Online and last seen</h3><p>See who is around. Do not want to share? Hide your last seen in Privacy settings.</p>
-      <div class="vis mini" style="display:flex;flex-direction:column;gap:8px"><div style="display:flex;align-items:center;gap:10px"><div class="av" style="width:30px;height:30px;font-size:12px">A</div><div style="flex:1">Aarav</div><span style="color:var(--violet);font-size:12px">online</span></div><div style="display:flex;align-items:center;gap:10px"><div class="av s" style="width:30px;height:30px;font-size:12px">M</div><div style="flex:1">Meera</div><span style="color:var(--mute);font-size:12px">5 min ago</span></div></div></article>
+<section id="features" aria-labelledby="f-h"><div class="wrap">
+  <h2 id="f-h">What is inside</h2>
+  <p class="sub">The basics done well, plus a few things you will not find in other messengers.</p>
+  <div class="grid g3">
+    <div class="card"><div class="ico"><svg aria-hidden="true"><use href="#i-chat"/></svg></div><h3>Chat and call</h3><p>Messages, voice notes, photos, stories, plus voice and video calls that ring even when the app is closed.</p></div>
+    <div class="card"><div class="ico"><svg aria-hidden="true"><use href="#i-game"/></svg></div><h3>Games with friends</h3><p>Challenge someone to a duel right inside the chat. Win coins and spend them on looks.</p></div>
+    <div class="card"><div class="ico"><svg aria-hidden="true"><use href="#i-spark"/></svg></div><h3>Titan AI, only when you ask</h3><p>Summarize a chat, find tasks or draft a reply. It does nothing until you tap, and never touches Secret chats.</p></div>
+    <div class="card"><div class="ico"><svg aria-hidden="true"><use href="#i-lock"/></svg></div><h3>Secret chats</h3><p>End-to-end encrypted text and photos. Not even we can read them.</p></div>
+    <div class="card"><div class="ico"><svg aria-hidden="true"><use href="#i-brush"/></svg></div><h3>Make it yours</h3><p>Free app looks and a separate theme for each chat, from calm to wild.</p></div>
+    <div class="card"><div class="ico"><svg aria-hidden="true"><use href="#i-phone"/></svg></div><h3>Android and web</h3><p>Use the Android app, or open it in any browser. On iPhone, add the web app to your home screen.</p></div>
   </div>
 </div></section>
 
-<!-- HOW -->
-<section id="how"><div class="wrap">
-  <p class="kicker rv">HOW IT WORKS</p>
-  <h2 class="sec rv" style="--i:1">From hello to game night in three steps.</h2>
-  <div class="steps" style="margin-top:40px">
-    <div class="step rv"><h3>Sign up</h3><p>Create your account and set your name and photo.</p></div>
-    <div class="step rv" style="--i:1"><h3>Find your people</h3><p>Search for friends, start a chat, make a group, or switch a chat to secret.</p></div>
-    <div class="step rv" style="--i:2"><h3>Chat. Play. Earn.</h3><p>Send a duel invite in the chat, win coins, and spend them in the shop.</p></div>
-  </div>
-</div></section>
-
-<!-- PRIVACY -->
-<section id="privacy"><div class="wrap">
-  <p class="kicker rv">PRIVACY AND SECURITY</p>
-  <h2 class="sec rv" style="--i:1">Clear about what is private, and what is not.</h2>
-  <p class="sec-sub rv" style="--i:2">We would rather tell you exactly how it works than make big promises.</p>
-  <div class="priv">
-    <div class="plist">
-      <div class="pi rv"><div class="ico"><svg><use href="#i-lock"/></svg></div><div><h3>End-to-end encrypted secret chats</h3><p>Text and photos in a secret chat are encrypted on your device. We cannot read them.</p></div></div>
-      <div class="pi rv" style="--i:1"><div class="ico"><svg><use href="#i-spark"/></svg></div><div><h3>AI only when you ask</h3><p>Titan AI sends nothing until you tap a button, and it never touches secret chats.</p></div></div>
-      <div class="pi rv" style="--i:2"><div class="ico"><svg><use href="#i-eyeoff"/></svg></div><div><h3>You control what others see</h3><p>Hide last seen, block people, and turn off message previews in notifications.</p></div></div>
-      <div class="pi rv" style="--i:3"><div class="ico"><svg><use href="#i-trash"/></svg></div><div><h3>Delete your account in the app</h3><p>One place in Settings removes your account and data. Details in our <a href="privacy.html">privacy policy</a>.</p></div></div>
+<section id="get" aria-labelledby="g-h"><div class="wrap">
+  <div class="final">
+    <h2 id="g-h">Try it. Delete it any time.</h2>
+    <p class="sub" style="margin-left:auto;margin-right:auto">Free to download. Takes a minute to set up.</p>
+    <div class="cta">
+      <a class="btn" href="https://github.com/Devasena-K09/TitanChatX-Releases/releases/latest/download/TitanChatX.apk">Download for Android</a>
+      <a class="btn ghost" href="https://app.titanchatx.questtitan.in">Open the web app</a>
     </div>
-    <div class="honest rv" style="--i:1">
-      <h3>The honest details</h3>
-      <p style="color:var(--mute);margin:0">Good privacy is knowing the limits.</p>
-      <ul>
-        <li><svg><use href="#i-dot"/></svg><span>Only secret chats are end-to-end encrypted. Normal chats are stored on our servers so features like search and Titan AI can work.</span></li>
-        <li><svg><use href="#i-dot"/></svg><span>Secret chats are tied to one phone. A recovery code lets you restore them on a new phone. If you lose both, they cannot be recovered.</span></li>
-        <li><svg><use href="#i-dot"/></svg><span>When you use Titan AI on a normal chat, the text for that request is processed by an AI provider.</span></li>
-        <li><svg><use href="#i-dot"/></svg><span>We do not sell your data.</span></li>
-      </ul>
-    </div>
-  </div>
-</div></section>
-
-<!-- WHAT'S NEW -->
-<section id="whatsnew"><div class="wrap">
-  <p class="kicker rv">WHAT'S NEW</p>
-  <h2 class="sec rv" style="--i:1">Fresh updates, every version.</h2>
-  <p class="sec-sub rv" style="--i:2">TitanChatX is growing fast. Here is what each update added.</p>
-  <div class="rels">
-    <div class="rel rv" style="--i:0"><div class="rv-ver"><b>3.22.0</b><span>Titanverse</span></div><p>Enter the Titanverse from its own button. A hub with planets for music, cinema, arcade, dreamscapes and your friends, a pixel room of your own that friends can visit, a Titan ID with levels, and an achievement collection.</p></div>
-    <div class="rel rv" style="--i:0"><div class="rv-ver"><b>3.21.0</b><span>Premium</span></div><p>A redesigned Chats and Updates experience. Swipe to pin, mute, archive or delete, search chats, people and messages in one place, and see friends listening or watching in a room. Updates now has a Daily Chaos card, live room cards, an animated constellation and a mood feed.</p></div>
-    <div class="rel rv" style="--i:0"><div class="rv-ver"><b>3.20.0</b><span>Pixel avatars</span></div><p>Make your own pixel avatar and see it in the room with your friends. New hair, outfits and extras unlock as your Titan XP level grows.</p></div>
-    <div class="rel rv" style="--i:0"><div class="rv-ver"><b>3.19.0</b><span>Personality</span></div><p>Take a 5 question quiz to find your Chat Personality, from The Jester to The Night Owl. Friends see it beside your name, with a conversation starter made for you and a match score in the constellation.</p></div>
-    <div class="rel rv" style="--i:0"><div class="rv-ver"><b>3.18.0</b><span>Music Battle</span></div><p>Music Battle puts two tracks head to head in a room. Everyone hears both, votes, and the winner plays for everyone.</p></div>
-    <div class="rel rv" style="--i:0"><div class="rv-ver"><b>3.17.0</b><span>Secret Box</span></div><p>Secret Box lets friends send you anonymous notes, only if you turn it on. Report or block anything, with daily limits and no links to keep it kind.</p></div>
-    <div class="rel rv" style="--i:0"><div class="rv-ver"><b>3.16.0</b><span>Capsule</span></div><p>Memory Capsule lets you seal a message to your future self or a friend. It stays locked until the date you choose, then opens with a little surprise.</p></div>
-    <div class="rel rv" style="--i:0"><div class="rv-ver"><b>3.15.0</b><span>Arcade</span></div><p>Daily Chaos gives you a new challenge every day with a streak to protect. Earn Titan XP and levels from three new mini-games, Tic-Tac-Toe, Reaction Race and Word Scramble, and see how you stack up on a friends leaderboard.</p></div>
-    <div class="rel rv" style="--i:0"><div class="rv-ver"><b>3.14.1</b><span>Mood matters</span></div><p>Mood now does something: friends see it beside your name in chats with a hint on how to reach you, you can find friends feeling the same mood, and room music suggestions follow your mood.</p></div>
-    <div class="rel rv" style="--i:0"><div class="rv-ver"><b>3.14.0</b><span>Universe</span></div><p>Friend Constellation turns your friends into stars around you, brighter and closer the closer you are, with friendship milestones. Mood Universe lets you pick Chill, Chaos, Dark, Dreamy, Focus or Mystery, and your rooms fill with that mood's own animated atmosphere.</p></div>
-    <div class="rel rv" style="--i:0"><div class="rv-ver"><b>3.13.0</b><span>Live</span></div><p>Live comments while you watch together, floating over the big screen, and an optional camera in voice so your live picture replaces your photo in the room. Both are opt-in, off by default, and comments are never saved.</p></div>
-    <div class="rel rv" style="--i:0"><div class="rv-ver"><b>3.12.0</b><span>Cinema</span></div><p>A cinema room with a big screen, curved sofa and fireplace, where the video plays right on the screen. Watch full screen in landscape, and build a shared queue so the next video plays on automatically for everyone. Night and Christmas looks work here too.</p></div>
-    <div class="rel rv" style="--i:0"><div class="rv-ver"><b>3.11.0</b><span>Cozy room</span></div><p>A brand new room with a sofa, bed, TV, spinning fan, plants and a sleeping cat. Night mode turns the lights off and lights the candles, and Christmas mode adds a tree, lights, snow and Santa hats. Watch together also works on phones now.</p></div>
-    <div class="rel rv" style="--i:0"><div class="rv-ver"><b>3.10.0</b><span>Lounge</span></div><p>Rooms are now a cozy lounge with a sofa, bean bags and chairs. Vibe modes glow and change the room's colour, tap anyone for their mini profile, and reactions pop up from whoever sent them.</p></div>
-    <div class="rel rv" style="--i:0"><div class="rv-ver"><b>3.9.0</b><span>Hangout</span></div><p>Voice hangout in Rooms. Talk live with up to 5 friends, with mute and leave controls and a glow around whoever is speaking.</p></div>
-    <div class="rel rv" style="--i:0"><div class="rv-ver"><b>3.8.0</b><span>Stay fresh</span></div><p>The app now tells you when a new version is out and what changed, and you can check for updates any time from your profile.</p></div>
-    <div class="rel rv" style="--i:1"><div class="rv-ver"><b>3.7.2</b><span>Type easy</span></div><p>The message box grows as you type so you can see everything you wrote. On a computer, Enter sends and Shift+Enter starts a new line.</p></div>
-    <div class="rel rv" style="--i:0"><div class="rv-ver"><b>3.7.1</b><span>Tidy</span></div><p>Delete a chat you no longer want. The chat header now fits small phones, with search, Space and Titan AI moved into a menu.</p></div>
-    <div class="rel rv" style="--i:0"><div class="rv-ver"><b>3.7.0</b><span>Cinema</span></div><p>Watch YouTube together in a room, in sync. Paste a link and everyone watches at the same point, songs included.</p></div>
-    <div class="rel rv" style="--i:1"><div class="rv-ver"><b>3.6.0</b><span>Jam</span></div><p>Music Together plays one track for the whole room, plus quick quizzes, would-you-rather, polls, truth and dare.</p></div>
-    <div class="rel rv" style="--i:2"><div class="rv-ver"><b>3.5.0</b><span>Rooms</span></div><p>Create a room, invite friends with a code, set your vibe and send live reactions that float up for everyone.</p></div>
-    <div class="rel rv" style="--i:3"><div class="rv-ver"><b>3.4.0</b><span>Vanish</span></div><p>Disappearing photos: open once, then the file is deleted. You see when it was opened.</p></div>
-    <div class="rel rv" style="--i:3"><div class="rv-ver"><b>3.3.0</b><span>Drops</span></div><p>A daily prompt you answer with a photo or a few words. Post yours to see your friends'.</p></div>
-    <div class="rel rv" style="--i:3"><div class="rv-ver"><b>3.2.0</b><span>Soundtrack</span></div><p>Add music to your stories from the Titan library. Pick the mood, clip length and start point.</p></div>
-    <div class="rel rv" style="--i:3"><div class="rv-ver"><b>3.1.0</b><span>Pulse</span></div><p>Share a short thought that fades after 24 hours, with a glowing orb that shows the time left.</p></div>
-    <div class="rel rv" style="--i:3"><div class="rv-ver"><b>3.0.0</b><span>Worlds</span></div><p>Coin Shop themes and bubble styles, Story Quest, calls that work across countries, and privacy settings.</p></div>
-  </div>
-  <p class="plan-note">Update by installing the newest version from the Get TitanChatX button.</p>
-</div></section>
-
-<!-- PLANS -->
-<section id="plans"><div class="wrap">
-  <p class="kicker rv">PLANS</p>
-  <h2 class="sec rv" style="--i:1">Titan plans, coming soon.</h2>
-  <p class="sec-sub rv" style="--i:2">Planned prices for the paid plans. We will share exactly what each plan includes at launch.</p>
-  <div class="plans">
-    <div class="plan rv"><div class="nm">WEEKLY</div><div class="pr">₹500</div><div class="per">per week</div></div>
-    <div class="plan best rv" style="--i:1"><span class="pill">MONTHLY</span><div class="nm">&nbsp;</div><div class="pr">₹1000</div><div class="per">per month</div></div>
-    <div class="plan rv" style="--i:2"><div class="nm">YEARLY</div><div class="pr">₹1800</div><div class="per">per year</div></div>
-  </div>
-  <p class="plan-note">Prices are planned and may change before launch.</p>
-</div></section>
-
-<!-- FAQ -->
-<section id="faq"><div class="wrap">
-  <p class="kicker rv">FAQ</p>
-  <h2 class="sec rv" style="--i:1">Questions, answered.</h2>
-  <div class="faq" style="margin-top:34px">
-    <details class="rv"><summary>Is every chat end-to-end encrypted?</summary><p>No. Secret chats are end-to-end encrypted. Normal chats are stored on our servers so search, Titan AI and other features can work. You choose which kind of chat to use.</p></details>
-    <details class="rv"><summary>Can I get back messages I deleted for everyone?</summary><p>Yes, your own. Recall keeps messages you delete for everyone for 30 days so you can restore them. Other people still see "Message deleted" unless you allow them to see it.</p></details>
-    <details class="rv"><summary>Does Titan AI read all my chats?</summary><p>No. It only reads the recent messages of a chat when you tap one of its buttons, and it never works on secret chats. Daily use is limited.</p></details>
-    <details class="rv"><summary>Which phones does it work on?</summary><p>Android first. We have no date to share for other platforms yet.</p></details>
-    <details class="rv"><summary>Do calls work between countries?</summary><p>Calls try to connect directly and use a relay server when your networks block that, which helps across countries and on mobile data. Quality still depends on your internet.</p></details>
-    <details class="rv"><summary>What are Titan Coins?</summary><p>An in-app reward earned from daily bonuses and games. You can spend them on chat themes and bubble styles. They have no cash value.</p></details>
-    <details class="rv"><summary>How do I delete my account?</summary><p>Open Settings and choose Delete my account, or follow the steps on our <a href="delete-account.html">delete account page</a>.</p></details>
-  </div>
-</div></section>
-
-<!-- FINAL -->
-<section id="get" style="padding-top:30px"><div class="wrap">
-  <div class="final rv">
-    <h2>Chat. Play. <span style="color:var(--violet)">Dominate.</span></h2>
-    <p id="installText">TitanChatX is coming to Google Play. Ask for early access and we will get back to you with the first build.</p>
-    <div class="cta" style="justify-content:center"><a class="btn" id="installBtn" data-install href="mailto:teamnirux@gmail.com?subject=TitanChatX%20early%20access">Ask for early access</a><a class="btn ghost" href="#showcase">Take the tour again</a></div>
-    <p class="note" id="installMeta" hidden></p>
-    <details id="installHelp" hidden style="max-width:520px;margin:22px auto 0;text-align:left"><summary>How to install the APK</summary><p>1. Open this page on your Android phone and tap Download.<br>2. Open the downloaded file. If Android asks, allow "Install unknown apps" for your browser.<br>3. Tap Install. If Play Protect warns about an unknown app, choose "Install anyway" only if you got the link from us.</p></details>
+    <details>
+      <summary>How to install the Android file</summary>
+      <p>1. Open this page on your Android phone and tap Download.<br>2. Open the downloaded file. If Android asks, allow "Install unknown apps" for your browser.<br>3. Tap Install. If Play Protect shows a warning for an app it has not seen before, choose "Install anyway" only if you got the link from us.<br>4. Want to be sure first? <a href="safe.html">Here is how to check the file</a>.</p>
+    </details>
   </div>
 </div></section>
 </main>
 
-<footer class="foot"><div class="wrap">
-  <div class="fgrid">
-    <div><a class="logo" href="#home"><svg><use href="#i-logo"/></svg><span>TITAN<b>CHATX</b></span></a><p style="margin:10px 0 0">Chat. Play. Dominate.</p></div>
-    <nav aria-label="Footer"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a><a href="cookies.html">Cookies</a><a href="delete-account.html">Delete account</a><a href="mailto:teamnirux@gmail.com">Contact</a></nav>
+<footer>
+  <div class="wrap">
+    <div><strong style="color:var(--text)">TitanChatX</strong><br>Chat. Play. Dominate.</div>
+    <nav aria-label="Footer"><a href="safe.html">Is it safe?</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="delete-account.html">Delete account</a><a href="mailto:teamnirux@gmail.com">Contact</a></nav>
   </div>
-  <p class="copy">&copy; 2026 TitanChatX. Screens on this site are illustrative.</p>
-</div></footer>
-
-<script src="app.js" defer></script>
+  <div class="wrap" style="margin-top:14px"><span>&copy; 2026 TitanChatX</span></div>
+</footer>
 </body>
 </html>
