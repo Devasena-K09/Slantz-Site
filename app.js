@@ -1,8 +1,8 @@
 /* ============ INSTALL LINKS: edit these two lines ============
-   play: your Google Play link, e.g. 'https://play.google.com/store/apps/details?id=com.titanchatx.app'
-   apk : a direct link to the signed APK, e.g. a GitHub Releases link or 'downloads/TitanChatX.apk'
+   play: your Google Play link, e.g. 'https://play.google.com/store/apps/details?id=com.slantz.app'
+   apk : a direct link to the signed APK, e.g. a GitHub Releases link or 'downloads/Slantz.apk'
    If both are empty, the button stays "Ask for early access". If both are set, Play wins. */
-const INSTALL = { play: '', apk: 'https://github.com/Devasena-K09/TitanChatX-Releases/releases/latest/download/TitanChatX.apk', version: '3.22.0' };
+const INSTALL = { play: '', apk: 'https://github.com/Devasena-K09/Slantz-Releases/releases/latest/download/Slantz.apk', version: '3.23.0' };
 
 (() => {
   'use strict';
@@ -25,7 +25,7 @@ const INSTALL = { play: '', apk: 'https://github.com/Devasena-K09/TitanChatX-Rel
     });
     if (INSTALL.play) {
       main.textContent = 'Get it on Google Play';
-      text.textContent = 'TitanChatX is available on Google Play for Android.';
+      text.textContent = 'Slantz is available on Google Play for Android.';
     } else {
       main.textContent = 'Download for Android (APK)';
       text.textContent = 'Download the Android app and install it in a minute.';
