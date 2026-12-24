@@ -1,22 +1,22 @@
-# TitanChatX — Official Website
+# Slantz — Official Website
 
 **Chat. Play. Dominate.**
 
-Official website and public web presence of **TitanChatX**, a communication and social entertainment platform designed to bring people closer through messaging, shared experiences, interactive spaces and community features.
+Official website and public web presence of **Slantz**, a communication and social entertainment platform designed to bring people closer through messaging, shared experiences, interactive spaces and community features.
 
-🌐 **Live Website:** https://titanchatx.questtitan.in  
-📱 **Android Downloads:** [TitanChatX Releases](https://github.com/Devasena-K09/TitanChatX-Releases)  
-📦 **Latest APK:** [Download TitanChatX](https://github.com/Devasena-K09/TitanChatX-Releases/releases/latest/download/TitanChatX.apk)
+🌐 **Live Website:** https://slantz.questtitan.in  
+📱 **Android Downloads:** [Slantz Releases](https://github.com/Devasena-K09/Slantz-Releases)  
+📦 **Latest APK:** [Download Slantz](https://github.com/Devasena-K09/Slantz-Releases/releases/latest/download/Slantz.apk)
 
 ---
 
 ## 1. About the Project
 
-TitanChatX is built around a simple idea: communication should be more than exchanging messages.
+Slantz is built around a simple idea: communication should be more than exchanging messages.
 
 The platform brings together conversations, communities, entertainment and interactive experiences in one connected environment.
 
-This repository contains the official TitanChatX website, including product information, downloads, legal pages and website functionality.
+This repository contains the official Slantz website, including product information, downloads, legal pages and website functionality.
 
 ## 2. Website Features
 
@@ -46,16 +46,16 @@ The website is a static website and currently does not require a separate build 
 The Android application is maintained separately from this website repository.
 
 **Dedicated Releases Repository:**  
-https://github.com/Devasena-K09/TitanChatX-Releases
+https://github.com/Devasena-K09/Slantz-Releases
 
 **Latest APK Download:**  
-https://github.com/Devasena-K09/TitanChatX-Releases/releases/latest/download/TitanChatX.apk
+https://github.com/Devasena-K09/Slantz-Releases/releases/latest/download/Slantz.apk
 
 The application download URL and displayed version number are configured in the `INSTALL` block at the top of `app.js`.
 
 ## 5. Updating the Website for a New App Version
 
-1. Upload the updated `TitanChatX.apk` to a new release in the TitanChatX-Releases repository.
+1. Upload the updated `Slantz.apk` to a new release in the Slantz-Releases repository.
 2. Keep the APK asset filename consistent.
 3. Update the application version in the `INSTALL` block inside `app.js`.
 4. Commit and push the website changes to the `main` branch.
@@ -63,20 +63,20 @@ The application download URL and displayed version number are configured in the 
 
 ## 6. Deployment and Hosting
 
-TitanChatX Website is hosted on **Cloudflare Pages**.
+Slantz Website is hosted on **Cloudflare Pages**.
 
 - Hosting type: Static website
 - Build command: None
 - Output directory: `/`
-- Source repository: `Devasena-K09/TitanChatX-Site`
-- Production domain: https://titanchatx.questtitan.in
+- Source repository: `Devasena-K09/Slantz-Site`
+- Production domain: https://slantz.questtitan.in
 
 Deployment is automatically triggered by repository updates according to the configured Cloudflare Pages integration.
 
 ## 7. Repository Structure
 
 ```text
-TitanChatX-Site/
+Slantz-Site/
 │
 ├── .github/
 │   └── workflows/
@@ -102,7 +102,7 @@ TitanChatX-Site/
 
 ## 8. Project Ownership
 
-**Project:** TitanChatX  
+**Project:** Slantz  
 **Ownership:** Individual Founder  
 **Founder:** Devasena K.  
 **GitHub:** https://github.com/Devasena-K09  
