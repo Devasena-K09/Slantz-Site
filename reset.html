@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Reset your TitanChatX password</title>
+<title>Reset your Slantz password</title>
 <style>
   :root{--bg:#07040f;--panel:#14101f;--line:#2a2340;--text:#f1edff;--mute:#9a8fb8;--violet:#8b5cf6;--err:#ff6b6b;--ok:#3ddc97}
   *{box-sizing:border-box}
@@ -24,7 +24,7 @@
 </head>
 <body>
 <main>
-  <div class="brand">TITANCHATX</div>
+  <div class="brand">SLANTZ</div>
   <h1>Choose a new password</h1>
   <p id="lead">Checking your link…</p>
   <form id="form" hidden>
@@ -87,7 +87,7 @@
       var r = await sb.auth.updateUser({ password: a });
       if (r.error) { go.disabled = false; return say(r.error.message, 'err'); }
       form.hidden = true; lead.textContent = 'Done.';
-      say('Your password is changed. Open TitanChatX and log in with it.', 'ok');
+      say('Your password is changed. Open Slantz and log in with it.', 'ok');
       await sb.auth.signOut();
     });
   }
