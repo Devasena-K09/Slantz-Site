@@ -146,10 +146,9 @@ footer a{color:var(--mute);margin-right:18px;text-decoration:none}footer a:hover
 @media(max-width:520px){.btn{width:100%}.ph{width:272px;height:560px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 </style>
-</head>
 <!-- Slantz motion theme: replace the old block with this one -->
 <style>
-:root{--bg:#07060e;--line:#2a2642;--mute:#b1acc8;--violet:#a48cff;--teal:#3ddcad}
+:root{--bg:#07060e;--line:#2a2642;--mute:#b1acc8;--violet:#a48cff;--teal:#4DF0B4}
 body{background:var(--bg)}
 /* moving aurora behind everything */
 .sz-aurora{position:fixed;inset:-25%;z-index:-1;pointer-events:none;background:radial-gradient(35% 30% at 25% 30%,#4432d655,transparent),radial-gradient(30% 28% at 78% 35%,#b8327a40,transparent),radial-gradient(32% 30% at 55% 80%,#0f8f7438,transparent);animation:szDrift 18s ease-in-out infinite alternate}
@@ -192,9 +191,6 @@ section{padding:60px 0!important}
 <script>
 document.addEventListener('DOMContentLoaded',()=>{
 const add=(cls,html,parent=document.body)=>{const d=document.createElement('div');d.className=cls;d.innerHTML=html;parent.appendChild(d);return d};
-const logo=document.getElementById('i-logo');
-if(logo){logo.setAttribute('viewBox','0 0 120 120');
-logo.innerHTML='<path d="M34 14H110L90 84H54L22 108L30 84H10Z" fill="#6A45F0" stroke="#6A45F0" stroke-width="12" stroke-linejoin="round"/><path d="M50 31L84 49L50 67Z" fill="#fff" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>';}
 const h=document.querySelector('.hero h1');
 if(h)h.innerHTML='Text it.<br><em>Then prove it.</em>';
 add('sz-aurora','').setAttribute('aria-hidden','true');
@@ -212,21 +208,22 @@ const onScroll=()=>{const max=document.documentElement.scrollHeight-innerHeight;
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 });
 </script>
+</head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <linearGradient id="lg-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1E0B55"/><stop offset=".55" stop-color="#5A22D6"/><stop offset="1" stop-color="#B63CF0"/></linearGradient>
 <linearGradient id="lg-bub" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#DCCBFF"/></linearGradient>
 <linearGradient id="lg-bolt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6A2BF0"/><stop offset="1" stop-color="#C13BE8"/></linearGradient>
-<symbol id="i-logo" viewBox="0 0 1024 1024"><rect width="1024" height="1024" rx="224" fill="url(#lg-bg)"/><path d="M300 250H724Q792 250 792 318V592Q792 660 724 660H478L338 772L362 660H300Q232 660 232 592V318Q232 250 300 250Z" fill="url(#lg-bub)"/><path d="M566 296L398 512H494L450 652L632 420H524Z" fill="url(#lg-bolt)"/><circle cx="736" cy="306" r="30" fill="#2EE6D6"/></symbol>
+
 <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 <symbol id="i-call" viewBox="0 0 24 24"><path d="M6 4h4l2 5-3 2a11 11 0 005 5l2-3 5 2v4a2 2 0 01-2 2A16 16 0 014 6a2 2 0 012-2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
 <symbol id="i-vid" viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 10l5-3v10l-5-3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
 </defs></svg>
 
 <header><div class="wrap">
-  <a class="logo word" href="#top" aria-label="Slantz home"><svg aria-hidden="true"><use href="#i-logo"/></svg><span>Slantz</span></a>
-  <nav class="main" aria-label="Main"><a href="#play">Play</a><a href="#ai">Titan AI</a><a href="#trust">Safety</a><a href="#faq">FAQ</a><a class="btn sm" href="#get">Get the app</a></nav>
+  <a class="logo" href="#top" aria-label="Slantz home"><svg viewBox="0 0 369 147" role="img" aria-label="Slantz" style="width:auto;height:46px;display:block" xmlns="http://www.w3.org/2000/svg"><g transform="translate(24.00 24.00) scale(1.0000)"><polygon points="26.72,5.00 99.54,5.00 82.13,72.00 48.49,72.00 23.45,88.69 25.73,72.00 6.71,72.00" fill="#4DF0B4" stroke="#4DF0B4" stroke-width="10" stroke-linejoin="round"/><polygon points="43.40,20.50 43.40,59.50 77.20,40.00" fill="#140A26" stroke="#140A26" stroke-width="5.2" stroke-linejoin="round"/></g><path d="M173.51714285714286 101.92571428571429Q168.27142857142857 101.92571428571429 164.26 100.19Q160.24857142857144 98.45428571428572 157.8957142857143 95.48428571428572Q155.54285714285714 92.51428571428572 155.15714285714284 88.73428571428572H166.65142857142857Q166.96 89.96857142857144 167.84714285714284 91.01Q168.7342857142857 92.05142857142857 170.12285714285713 92.70714285714286Q171.51142857142858 93.36285714285714 173.28571428571428 93.36285714285714Q175.21428571428572 93.36285714285714 176.41 92.82285714285715Q177.60571428571427 92.28285714285714 178.1842857142857 91.47285714285715Q178.76285714285714 90.66285714285715 178.76285714285714 89.81428571428572Q178.76285714285714 88.50285714285714 177.83714285714285 87.80857142857143Q176.91142857142856 87.11428571428571 175.21428571428572 86.57428571428571Q173.51714285714286 86.03428571428572 171.20285714285714 85.41714285714286Q168.65714285714284 84.72285714285715 166.03428571428572 83.91285714285715Q163.41142857142856 83.10285714285715 161.1742857142857 81.94571428571429Q158.93714285714285 80.78857142857143 157.62571428571428 78.86Q156.31428571428572 76.93142857142857 156.31428571428572 74.07714285714286Q156.31428571428572 70.68285714285715 158.20428571428573 67.90571428571428Q160.09428571428572 65.12857142857143 163.72 63.47Q167.34571428571428 61.81142857142857 172.43714285714285 61.81142857142857Q179.61142857142858 61.81142857142857 183.77714285714285 65.01285714285714Q187.94285714285715 68.21428571428572 188.71428571428572 73.76857142857143H177.9142857142857Q177.52857142857144 72.14857142857143 176.10142857142858 71.30000000000001Q174.6742857142857 70.45142857142858 172.43714285714285 70.45142857142858Q169.96857142857144 70.45142857142858 168.6957142857143 71.33857142857144Q167.42285714285714 72.22571428571429 167.42285714285714 73.38285714285715Q167.42285714285714 74.38571428571429 168.34857142857143 75.04142857142858Q169.27428571428572 75.69714285714286 171.01 76.19857142857143Q172.74571428571429 76.7 175.06 77.39428571428572Q179.38 78.47428571428571 182.81285714285713 79.67Q186.24571428571429 80.86571428571429 188.25142857142856 82.98714285714286Q190.25714285714287 85.10857142857142 190.25714285714287 89.04285714285714Q190.33428571428573 92.74571428571429 188.29000000000002 95.63857142857142Q186.24571428571429 98.53142857142858 182.50428571428571 100.22857142857143Q178.76285714285714 101.92571428571429 173.51714285714286 101.92571428571429ZM191.79999999999998 101.0V47.0H203.37142857142857V101.0ZM218.79999999999998 101.92571428571429Q214.24857142857144 101.92571428571429 211.31714285714287 100.38285714285715Q208.38571428571427 98.84 207.03571428571428 96.25571428571429Q205.68571428571428 93.67142857142858 205.68571428571428 90.50857142857143Q205.68571428571428 87.03714285714285 207.42142857142858 84.37571428571428Q209.15714285714284 81.71428571428572 212.85999999999999 80.17142857142858Q216.56285714285713 78.62857142857143 222.34857142857143 78.62857142857143H231.76Q231.76 76.00571428571429 231.06571428571428 74.34714285714287Q230.37142857142857 72.68857142857144 228.86714285714285 71.87857142857143Q227.36285714285714 71.06857142857143 224.8942857142857 71.06857142857143Q222.1942857142857 71.06857142857143 220.22714285714284 72.22571428571429Q218.26 73.38285714285715 217.79714285714286 75.85142857142857H206.68857142857144Q207.0742857142857 71.60857142857142 209.46571428571428 68.4842857142857Q211.85714285714286 65.36 215.82999999999998 63.58571428571429Q219.80285714285714 61.81142857142857 224.97142857142856 61.81142857142857Q230.5257142857143 61.81142857142857 234.65285714285716 63.58571428571429Q238.78 65.36 241.0557142857143 68.87Q243.33142857142857 72.38 243.33142857142857 77.47142857142858V101.0H233.76571428571427L232.53142857142856 95.21428571428571H232.22285714285715Q230.98857142857142 96.91142857142857 229.52285714285713 98.18428571428572Q228.05714285714285 99.45714285714286 226.39857142857142 100.26714285714286Q224.74 101.07714285714286 222.81142857142856 101.50142857142858Q220.88285714285715 101.92571428571429 218.79999999999998 101.92571428571429ZM222.88857142857142 93.13142857142857Q224.81714285714284 93.13142857142857 226.2057142857143 92.5142857142857Q227.59428571428572 91.89714285714285 228.6357142857143 90.85571428571428Q229.67714285714285 89.81428571428572 230.2942857142857 88.42571428571429Q230.91142857142856 87.03714285714285 231.22 85.41714285714286H223.73714285714286Q221.73142857142858 85.41714285714286 220.45857142857142 85.91857142857143Q219.18571428571428 86.42 218.56857142857143 87.30714285714285Q217.95142857142855 88.19428571428571 217.95142857142855 89.42857142857143Q217.95142857142855 90.66285714285715 218.56857142857143 91.47285714285715Q219.18571428571428 92.28285714285714 220.34285714285716 92.70714285714286Q221.5 93.13142857142857 222.88857142857142 93.13142857142857ZM245.6457142857143 101.0V62.73714285714286H255.44285714285715L256.4457142857143 69.06285714285714H256.75428571428574Q258.5285714285714 65.59142857142857 261.69142857142856 63.701428571428565Q264.8542857142857 61.81142857142857 269.7142857142857 61.81142857142857Q274.57428571428574 61.81142857142857 277.8914285714286 63.932857142857145Q281.2085714285714 66.05428571428573 282.9442857142857 70.02714285714286Q284.68 74.0 284.68 79.78571428571429V101.0H273.10857142857145V80.86571428571429Q273.10857142857145 76.39142857142858 271.37285714285713 73.96142857142857Q269.63714285714286 71.53142857142858 265.6257142857143 71.53142857142858Q263.15714285714284 71.53142857142858 261.26714285714286 72.68857142857144Q259.37714285714287 73.84571428571428 258.29714285714283 76.0442857142857Q257.21714285714285 78.24285714285715 257.21714285714285 81.32857142857142V101.0ZM305.0457142857143 101.0Q300.8028571428572 101.0 297.60142857142864 99.65Q294.40000000000003 98.3 292.5871428571429 95.21428571428572Q290.7742857142857 92.12857142857143 290.7742857142857 86.80571428571429V72.14857142857143H284.29428571428576V62.73714285714286H290.7742857142857L292.08571428571435 52.01428571428572H302.4228571428572V62.73714285714286H312.22V72.14857142857143H302.34571428571434V86.96000000000001Q302.34571428571434 89.35142857142857 303.4257142857143 90.31571428571428Q304.5057142857143 91.28 307.05142857142863 91.28H312.14285714285717V101.0ZM311.14000000000004 101.0V91.82L329.96285714285716 72.22571428571429H311.3714285714286V62.73714285714286H343.07714285714286V71.91714285714286L324.02285714285716 91.51142857142857H343.46285714285716V101.0Z" fill="#FFFFFF"/><metadata></metadata></svg></a>
+  <nav class="main" aria-label="Main"><a href="#play">Play</a><a href="#ai">Slantz AI</a><a href="#trust">Safety</a><a href="#faq">FAQ</a><a class="btn sm" href="#get">Get the app</a></nav>
 </div></header>
 
 <main id="main">
@@ -257,7 +254,7 @@ addEventListener('scroll',onScroll,{passive:true});onScroll();
     <div class="stat"><b>0</b><span>ads, ever in your chats</span></div>
     <div class="stat"><b>11</b><span>free app looks</span></div>
     <div class="stat"><b>16</b><span>themes for each chat</span></div>
-    <div class="stat"><b>1 tap</b><span>to ask Titan AI</span></div>
+    <div class="stat"><b>1 tap</b><span>to ask Slantz AI</span></div>
   </div></div>
 </div>
 
@@ -290,7 +287,7 @@ addEventListener('scroll',onScroll,{passive:true});onScroll();
   <div class="row" style="margin-top:84px">
     <div class="stage reveal"><div data-phone="secret" data-name="Rhea" data-lock="1"></div></div>
     <div class="copy reveal"><p class="eyebrow">SECRET CHATS</p><h3>When it is just between you two.</h3>
-      <p>Secret chats are end-to-end encrypted, so only you and the other person can read them. Titan AI stays off there.</p>
+      <p>Secret chats are end-to-end encrypted, so only you and the other person can read them. Slantz AI stays off there.</p>
       <ul class="ticks"><li><svg><use href="#i-check"/></svg>End-to-end encrypted text and photos</li><li><svg><use href="#i-check"/></svg>Not readable by us</li><li><svg><use href="#i-check"/></svg>Normal chats are not end-to-end encrypted</li></ul></div>
   </div>
 </div></section>
@@ -307,7 +304,7 @@ addEventListener('scroll',onScroll,{passive:true});onScroll();
     </div>
     <div class="term" data-term><div class="bar2"><i></i><i></i><i></i></div><pre></pre></div>
   </div>
-  <p class="honest">One honest detail: only Secret chats are end-to-end encrypted. Normal chats are stored on our servers so search and Titan AI can work.</p>
+  <p class="honest">One honest detail: only Secret chats are end-to-end encrypted. Normal chats are stored on our servers so search and Slantz AI can work.</p>
   <div class="cta" style="margin-top:26px"><a class="btn" href="safe.html">Read: Is it safe?</a><a class="btn ghost" href="https://github.com/Devasena-K09/Slantz-Releases/releases/latest">See the latest release</a></div>
 </div></div></section>
 
@@ -317,7 +314,7 @@ addEventListener('scroll',onScroll,{passive:true});onScroll();
   <details><summary>Will it take money or access my bank?</summary><p>No. It does not ask for card or bank details, and it cannot see your bank apps or messages from other apps.</p></details>
   <details><summary>Does it work on iPhone?</summary><p>Open the web app in Safari and choose Share, then Add to Home Screen. A full iPhone app is planned for later.</p></details>
   <details><summary>Who is it for?</summary><p>Slantz is for people aged 18 and over.</p></details>
-  <details><summary>Who can read my chats?</summary><p>Secret chats are end-to-end encrypted, so only you and your friend can read them. Normal chats are stored on our servers, protected by access rules, so that search and Titan AI can work.</p></details>
+  <details><summary>Who can read my chats?</summary><p>Secret chats are end-to-end encrypted, so only you and your friend can read them. Normal chats are stored on our servers, protected by access rules, so that search and Slantz AI can work.</p></details>
 </div></section>
 
 <section id="get" style="padding-top:20px"><div class="wrap"><div class="final reveal">
@@ -358,14 +355,14 @@ class Phone{
    <div class="ph-head"><div class="av">${this.group?'W':this.name[0]}</div><div class="t"><b>${this.lock?'🔒 ':''}${this.name}</b><small>${this.group?'Aarav, Rhea, you':'online'}</small></div>${PH_SVG}</div>
    <div class="banner"></div><div class="msgs"></div><div class="comp">Message<i></i></div>
    <div class="game"><div class="top"><span>Titan Crush duel</span><span>Score <b class="sc">0</b></span></div><div class="bar"><i></i></div><div class="board"></div></div>
-   <div class="sheet"><div class="gr"></div><h5>✦ Titan AI <span>only when you tap</span></h5><p class="d">Reads the recent messages of "${this.name}" to help you.</p>
+   <div class="sheet"><div class="gr"></div><h5>✦ Slantz AI <span>only when you tap</span></h5><p class="d">Reads the recent messages of "${this.name}" to help you.</p>
      <div class="chipr"><b data-c="sum">Summarize</b><b data-c="task">Find tasks</b><b data-c="draft">Draft a reply</b></div><div class="out-ai"></div><div class="tasks"></div></div>
    <div class="toast"></div></div></div>`;
   this.ph=host.querySelector('.ph');this.q=s=>host.querySelector(s);
   this.msgs=this.q('.msgs');
   this.tabsEl=tabsSel?document.querySelector(tabsSel):null;
   if(this.tabsEl){
-   const L={chat:'Chat',play:'Play',ai:'Titan AI',looks:'Looks',secret:'Secret'};
+   const L={chat:'Chat',play:'Play',ai:'Slantz AI',looks:'Looks',secret:'Secret'};
    scenes.forEach((s,k)=>{const b=document.createElement('button');b.className='tab';b.role='tab';b.textContent=L[s];b.onclick=()=>this.go(k);this.tabsEl.appendChild(b)});
   }
   this.setTab();
@@ -467,7 +464,7 @@ class Phone{
   this.say('out','Yes. Do not tell anyone',reduce);await this.w(1100);
   const off=this.typing();await this.w(1200);off();
   this.say('in','Deleting this after 👀',reduce);await this.w(1000);
-  this.toast('Titan AI is off in secret chats');await this.w(2600);
+  this.toast('Slantz AI is off in secret chats');await this.w(2600);
  }
 }
 document.querySelectorAll('[data-phone]').forEach(h=>new Phone(h,h.dataset.phone.split(','),h.dataset.tabs));
